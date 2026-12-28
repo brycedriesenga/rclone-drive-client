@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal rclone Drive Client</title>
+<meta name="description" content="Homepage for a personal, single-user Google Drive OAuth client used with rclone.">
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0; padding: 3rem 1.25rem;
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #1c1c1e; background: #fbfbfc;
+  }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 { font-size: 2rem; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 1rem; }
+  h2 { font-size: 1.15rem; margin: 2.25rem 0 0.5rem; }
+  p, li { color: #3a3a3c; }
+  a { color: #0969da; }
+  nav { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #d8d8dc; }
+  nav a { margin-right: 1.25rem; }
+  .note { font-size: 0.92rem; color: #6e6e73; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f5f5f7; background: #161617; }
+    p, li { color: #d1d1d6; }
+    a { color: #6cb6ff; }
+    nav { border-top-color: #38383a; }
+    .note { color: #a1a1a6; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Personal rclone Drive Client</h1>
+  <p>
+    This is the homepage for a personal, single-user Google Drive OAuth client
+    created by Bryce Driesenga for use with
+    <a href="https://rclone.org/">rclone</a>, the command-line program for
+    managing files on cloud storage.
+  </p>
+
+  <h2>What it does</h2>
+  <p>
+    The client lets rclone, running on the owner's own devices, access the
+    owner's own Google Drive account so the owner can list, copy, move, and
+    sync their files between Google Drive and their local storage. It exists
+    because rclone's shared Google Drive client ID is being retired, and
+    rclone recommends that each user create their own.
+  </p>
+
+  <h2>Who it is for</h2>
+  <p>
+    This client is for the owner's personal use only. It is not a public
+    service, has no sign-up, and is not offered to other users. There is no
+    server behind this site: it is a static page, and rclone runs locally on
+    the owner's devices.
+  </p>
+
+  <p class="note">
+    This page is not affiliated with or endorsed by the rclone project or
+    Google. rclone is a separate open-source project; see
+    <a href="https://rclone.org/drive/#making-your-own-client-id">rclone's
+    documentation</a> for how personal client IDs work.
+  </p>
+
+  <nav>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="https://github.com/brycedriesenga">Contact via GitHub</a>
+  </nav>
+</main>
+</body>
+</html>
